@@ -1,0 +1,178 @@
+ @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap0');
+ @import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+ body{
+    background-color:  hsl(30, 38%, 92%);
+    display: flex;
+    justify-content: center;
+    height: 95vh;
+    align-items: center;
+    
+ }
+ .container{
+    display: flex;
+    justify-content: center;
+    height: 500px;
+    width:600PX;
+    align-items: center;
+
+    background-color:hsl(0, 0%, 100%) ;
+    border-top-left-radius: 24px;
+    border-top-right-radius: 24px;
+    border-bottom-left-radius: 24px;
+    border-bottom-right-radius: 24px;
+
+ }
+ .product{
+    height: 500px;
+    border-top-left-radius:24px;
+    border-bottom-left-radius: 24px;
+    width: 350px;
+ }
+ .product-image{
+    height:500PX;
+    width: 350px;
+ }
+ .cart{
+    height: 13px;
+    width: 13px;
+    padding-right: 5px;
+
+ }
+ button{
+    background-color: hsl(158, 42%, 18%);
+    display: inline-block;
+    padding: 10px;
+    width:280px;
+    height:50px;
+    text-align: center;
+    border-radius: 10px;
+    position: relative;
+    top:20px;
+    color:hsl(0, 0%, 100%);
+    font-family: 'Montserrat', sans-serif;
+    font-weight:500;
+    font-size: medium;
+ }
+    .product-content{
+        width: 350px;
+        height: 500px;
+        padding-right: 200px;
+        padding-left: 10px;
+      
+    }
+    .price{
+        text-decoration: line-through;
+        color: GRAY;
+        font-family: 'Montserrat', sans-serif;
+     
+    }
+    .price-content{
+        display: flex;
+        gap:20px;
+        position: relative;
+        top: 20px;
+        justify-content: start;
+        align-items: center;
+    }
+    h1,span{
+        font-family: 'Fraunces', serif;
+        font-weight: 700;
+        position: relative;
+        top: 30px;
+        margin: 0;
+
+    }
+    .first-line{
+        font-family:"montserrat" , sans-serif;
+        font-weight: 500;
+        color: gray;
+        position: relative;
+        top: 30px;
+    }
+    h2{
+        font-family: "Fraunces", serif;
+        font-weight: 700;
+        color: hsl(158, 36%, 37%);
+        font-size: 30px;
+    }
+    .para{
+        font-family: "Montserrat", sans-serif;
+        font-weight: 500;
+        color: gray;
+        position: relative;
+        top: 30px;
+        line-height: 25px;
+        padding-right: 30px;
+
+    }
+@media (max-width:426px){
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    flex-direction: column;
+    height: 600px;
+    width: 350px;
+}
+.product{
+    content: url(./images/image-product-mobile.jpg);
+    height: 250px;
+    width:350px;;
+    border-bottom-left-radius: 0px;
+
+
+}
+.product-image{
+    height: 250px;
+    width: 350px;
+    position: relative;
+    bottom:88px;
+    
+}
+.product-content{
+    height: 175px;
+    width: 350px;
+    position: relative;
+    bottom: 100px;
+    padding-right: 10px;
+}
+.first-line{
+    font-size: 12px;
+    position: relative;
+    margin: 0;
+    left:10px;
+}
+h1{
+    font-size: 28px;
+    display: inline-block;
+    top:35px;
+    left:10px;
+
+}
+.para{
+    font-size: 14px;
+    line-height: 20px;
+    left:10px;
+
+}
+.price{
+    font-size: 12px;
+}
+.price-content{
+    top:10px;
+    left:10px;
+}
+button{
+    top: 10px;
+    left: 10px;
+    width:300px;
+
+}
+}
